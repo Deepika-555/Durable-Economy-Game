@@ -113,4 +113,3 @@ The test follows these steps:
    ```bash
    node tests/crash-simulation.js
    ```
-   *(Note: This uses Node's native `fetch` module, requiring Node.js 18+ on the host environment)*.
